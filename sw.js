@@ -1,6 +1,6 @@
 // Offline + updates. The browser re-checks this small file when the app opens; when the version changes,
 // it downloads the new app files once (about 150 KB) and the app offers “Restart to update”.
-const VERSION = '1.14.1-d732c64e';
+const VERSION = '1.15.0-8a151f74';
 const CACHE = 'nudge-phone-' + VERSION;
 const FILES = ["./","index.html","app.js","phone.css","skins.css","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png","fonts/OFL.txt","fonts/fell.woff2","fonts/fraktur.woff2"];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))); });
